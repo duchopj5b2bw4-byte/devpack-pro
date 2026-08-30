@@ -1,0 +1,8 @@
+{
+  "name": "simplify-pro",
+  "version": "1.1.1",
+  "description": "Simplifies and refines recently-changed code for clarity and maintainability while preserving exact behavior. Verifies every change with the project's own checks and reports before/after metrics.",
+  "author": {
+    "name": "duchopj5b2bw4-byte"
+  }
+}

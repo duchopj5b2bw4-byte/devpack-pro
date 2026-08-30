@@ -1,0 +1,35 @@
+{
+  "name": "devpack-pro",
+  "owner": {
+    "name": "duchopj5b2bw4-byte"
+  },
+  "plugins": [
+    {
+      "name": "simplify-pro",
+      "source": "./plugins/simplify-pro",
+      "description": "Simplifies recently-changed code without changing behavior — verified by the project's own typecheck/lint/tests, with before/after complexity metrics and automatic rollback of failed batches",
+      "version": "1.1.1",
+      "author": { "name": "duchopj5b2bw4-byte" },
+      "category": "development",
+      "keywords": ["refactoring", "clean-code", "code-quality"]
+    },
+    {
+      "name": "session-notes-pro",
+      "source": "./plugins/session-notes-pro",
+      "description": "Structured session recaps and self-contained handoff prompts from your git diff and conversation — zero hooks or setup required",
+      "version": "1.0.1",
+      "author": { "name": "duchopj5b2bw4-byte" },
+      "category": "productivity",
+      "keywords": ["notes", "handoff", "recap", "documentation"]
+    },
+    {
+      "name": "design-pro",
+      "source": "./plugins/design-pro",
+      "description": "Anti-AI-slop frontend design rules: real type scales, spacing rhythm, motion restraint, dark-mode parity, and CJK/Chinese typography",
+      "version": "1.1.0",
+      "author": { "name": "duchopj5b2bw4-byte" },
+      "category": "design",
+      "keywords": ["frontend", "ui", "css", "typography"]
+    }
+  ]
+}
