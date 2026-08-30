@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.0 — business-model restructure: 3 free / 10 private
+
+- Public marketplace now ships **3 complete free plugins**: simplify-pro, session-notes-pro, design-pro.
+- The 7 quality plugins (review, debug, test-writer, security, context, commit, feature-dev), the new **report-pro** (CSV/JSON → daily/weekly reports with zero fabricated numbers), and the team suite (ci-gate + team-pack) moved to the **private marketplace repo** — buyers get collaborator access via license.
+- Public repo history rewritten (orphan rebase + force push) so premium plugin sources exist nowhere public — not even in old commits; releases v1.0.1/v1.1.0 and their tags deleted for the same reason.
+- Public landing page and README updated to the free/Pro split. Dogfood receipts for free plugins stay public; Pro receipts live in the private repo.
+
+Historical detail (development-process log, applies to the family as a whole): all ten components went through two rounds of independent fresh-agent testing; the fix lists below record what those tests changed. Pro plugin sources are private from v2.0.0 on; their test receipts ship in the private repo.
+
 Per-plugin versions: simplify-pro tracks its own line (1.1.x); all other plugins share the pack release cadence below. `materialize-devpack.js` (kept by the maintainer alongside this repo) re-materializes the local ZCode cache after any version bump.
 
 ## 2026-08-30 — second independent test round (commit-pro 1.0.1, session-notes-pro 1.0.1, debug-pro 1.0.1, test-writer-pro 1.0.1)

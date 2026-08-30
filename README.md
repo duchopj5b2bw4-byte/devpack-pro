@@ -1,42 +1,39 @@
-# DevPack Pro — 10 个实战增强版 Claude Code 插件
+# DevPack Pro — Claude Code 工作流插件（免费 3 件套 + Pro 全家桶）
 
 [English](README.en.md) | 中文
 
-开源插件里需求最硬的 10 个概念（官方市场合计 300 万+ 安装验证），逐个重写并补上原版的短板。全部原创提示词，MIT 许可，**10/10 实测**。
+免费包含 3 个完整插件（结构对齐官方市场安装量最高的开源概念，逐个补上原版短板，全部原创提示词、MIT）。**10/10 全家桶组件都经过两轮独立 fresh-agent 实测**，实测报告见 [docs/receipts/](docs/receipts/)。
 
-## 目录
+## 免费插件
 
-| # | 插件 | 改造自（安装量） | 核心增强 |
-|---|---|---|---|
-| 1 | [simplify-pro](plugins/simplify-pro/) | code-simplifier (21–34万) | 测试验证+回滚+量化报告，已实战 v1.1 |
-| 2 | [commit-pro](plugins/commit-pro/) | commit-commands (17万) | 约定式提交+破坏性变更检测+PR 正文+changelog |
-| 3 | [review-pro](plugins/review-pro/) | code-review (26–43万) | 严重度×置信度打分，先验证再报告，杀误报 |
-| 4 | [context-pro](plugins/context-pro/) | claude-md-management (28万) | token 预算纪律+矛盾检测，兼容 AGENTS.md |
-| 5 | [design-pro](plugins/design-pro/) | frontend-design (56–110万) | 反 AI 味设计规范+中文排版规则 |
-| 6 | [feature-dev-pro](plugins/feature-dev-pro/) | feature-dev (25万) | 探索/架构/实现三 agent + 权衡文档 |
-| 7 | [security-review-pro](plugins/security-review-pro/) | security-guidance (24万) | OWASP 映射清单+密钥泄露扫描 |
-| 8 | [session-notes-pro](plugins/session-notes-pro/) | remember (5万) | 零 hooks 依赖，/recap + /handoff |
-| 9 | [test-writer-pro](plugins/test-writer-pro/) | 测试类需求（Playwright 18万佐证） | 行为钉死测试+框架自动识别 |
-| 10 | [debug-pro](plugins/debug-pro/) | Superpowers 调试工作流 (48万套件) | 假设树+根因契约，禁贴创可贴修复 |
+| 插件 | 改造自（安装量） | 核心增强 |
+|---|---|---|
+| [simplify-pro](plugins/simplify-pro/) | code-simplifier (21–34万) | 测试验证+失败回滚+量化报告（v1.1 实战：LOC 111→78、嵌套 7→2） |
+| [session-notes-pro](plugins/session-notes-pro/) | remember (5万) | 零 hooks，/recap + /handoff，每条声明可溯源 |
+| [design-pro](plugins/design-pro/) | frontend-design (56–110万) | 反 AI 味规范+中文排版+组件状态完备性 |
 
-> ✅ **10/10 全部实测**：每个插件都在真实代码上跑过并有可复现产物（红→绿闭环、审查报告、审计报告、架构文档、设计报告）。测试场与报告样例见 `docs/` 与各插件 README。
+## Pro 全家桶（$49，私有 marketplace）
+
+免费版之上再解锁 **7 个质量插件 + 高级插件 + 团队套件**：
+
+- **review-pro**（审查：严重度×置信度打分，杀误报）
+- **debug-pro**（调试：假设树+根因契约，禁贴创可贴）
+- **test-writer-pro**（测试：行为钉死+TDD，实测落地过完整特性）
+- **security-review-pro**（安全：OWASP 映射+攻击场景强制）
+- **context-pro**（记忆：CLAUDE.md/AGENTS.md 逐条验证审计）
+- **commit-pro**（提交：破坏性变更检测+PR 正文）
+- **feature-dev-pro**（特性：探索→架构→实现，审批门）
+- **report-pro**（报表自动化：CSV/JSON→日报周报，零编造数字）
+- **ci-gate + team-pack**（CI 门禁 + 团队规范包）
+
+购买后获得私有 marketplace 仓库协作者权限，一条命令安装全部。落地页：https://duchopj5b2bw4-byte.github.io/devpack-pro/
 
 ## 安装
 
 ```bash
-/plugin marketplace add <你的GitHub用户名>/devpack-pro
-/plugin install simplify-pro@devpack-pro    # 或任意单个
+/plugin marketplace add duchopj5b2bw4-byte/devpack-pro
 ```
 
-## 定价建议
+## License
 
-- **免费层**：GitHub 全部开源（分发 + 口碑），官方目录逐个提交搏曝光
-- **Pro 捆绑**（Lemon Squeezy / Creem，$49）：10 个插件 + license key 解锁的团队规范包（统一 commit 语言/审查基线/设计 token）
-- **单买**（$19）：只想要某一个的买家
-- simplify-pro 单品数据最好，拿它当引流主门面
-
-## 法律与口碑
-
-- 所有提示词为原创撰写，未复制上游文本；README 中注明概念出处
-- MIT 允许商用改造，但**换皮零改动必被社区识别**——每个插件的增强点就是产品本身
-- 上架前建议对每个插件跑一遍 simplify-pro 的实战校验流程（真实项目 + 行为钉死测试）
+免费插件 MIT。Pro 为付费私有软件。
